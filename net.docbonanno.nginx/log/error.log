@@ -1,0 +1,477 @@
+2026/03/15 19:27:26 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/03/15 19:27:26 [notice] 28#28: gracefully shutting down
+2026/03/15 19:27:26 [notice] 29#29: gracefully shutting down
+2026/03/15 19:27:26 [notice] 30#30: gracefully shutting down
+2026/03/15 19:27:26 [notice] 31#31: gracefully shutting down
+2026/03/15 19:27:26 [notice] 34#34: gracefully shutting down
+2026/03/15 19:27:26 [notice] 33#33: gracefully shutting down
+2026/03/15 19:27:26 [notice] 35#35: gracefully shutting down
+2026/03/15 19:27:26 [notice] 32#32: gracefully shutting down
+2026/03/15 19:27:26 [notice] 28#28: exiting
+2026/03/15 19:27:26 [notice] 30#30: exiting
+2026/03/15 19:27:26 [notice] 29#29: exiting
+2026/03/15 19:27:26 [notice] 31#31: exiting
+2026/03/15 19:27:26 [notice] 34#34: exiting
+2026/03/15 19:27:26 [notice] 33#33: exiting
+2026/03/15 19:27:26 [notice] 28#28: exit
+2026/03/15 19:27:26 [notice] 32#32: exiting
+2026/03/15 19:27:26 [notice] 30#30: exit
+2026/03/15 19:27:26 [notice] 29#29: exit
+2026/03/15 19:27:26 [notice] 35#35: exiting
+2026/03/15 19:27:26 [notice] 31#31: exit
+2026/03/15 19:27:26 [notice] 35#35: exit
+2026/03/15 19:27:26 [notice] 34#34: exit
+2026/03/15 19:27:26 [notice] 33#33: exit
+2026/03/15 19:27:26 [notice] 32#32: exit
+2026/03/15 19:27:26 [notice] 1#1: signal 17 (SIGCHLD) received from 28
+2026/03/15 19:27:26 [notice] 1#1: worker process 28 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: worker process 31 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: worker process 33 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:27:26 [notice] 1#1: signal 17 (SIGCHLD) received from 35
+2026/03/15 19:27:26 [notice] 1#1: worker process 35 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:27:26 [notice] 1#1: signal 17 (SIGCHLD) received from 29
+2026/03/15 19:27:26 [notice] 1#1: worker process 29 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: worker process 30 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: worker process 32 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: worker process 34 exited with code 0
+2026/03/15 19:27:26 [notice] 1#1: exit
+2026/03/15 19:27:27 [notice] 1#1: using the "epoll" event method
+2026/03/15 19:27:27 [notice] 1#1: nginx/1.28.2
+2026/03/15 19:27:27 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/03/15 19:27:27 [notice] 1#1: OS: Linux 6.12.72-linuxkit
+2026/03/15 19:27:27 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/03/15 19:27:27 [notice] 1#1: start worker processes
+2026/03/15 19:27:27 [notice] 1#1: start worker process 28
+2026/03/15 19:27:27 [notice] 1#1: start worker process 29
+2026/03/15 19:27:27 [notice] 1#1: start worker process 30
+2026/03/15 19:27:27 [notice] 1#1: start worker process 31
+2026/03/15 19:27:27 [notice] 1#1: start worker process 32
+2026/03/15 19:27:27 [notice] 1#1: start worker process 33
+2026/03/15 19:27:27 [notice] 1#1: start worker process 34
+2026/03/15 19:27:27 [notice] 1#1: start worker process 35
+2026/03/15 19:27:48 [error] 28#28: *1 open() "/home/docbonanno/static/admin/css/base.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/base.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:27:48 [error] 29#29: *4 open() "/home/docbonanno/static/admin/css/dark_mode.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/dark_mode.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:27:48 [error] 32#32: *7 open() "/home/docbonanno/static/admin/js/theme.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/theme.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:27:48 [error] 31#31: *6 open() "/home/docbonanno/static/admin/css/responsive.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/responsive.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:27:48 [error] 29#29: *3 open() "/home/docbonanno/static/admin/css/nav_sidebar.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/nav_sidebar.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:27:48 [error] 30#30: *5 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:27:48 [error] 30#30: *5 open() "/home/docbonanno/static/admin/js/nav_sidebar.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/nav_sidebar.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:30:10 [error] 33#33: *8 open() "/home/docbonanno/static/admin/js/nav_sidebar.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/nav_sidebar.js HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 19:30:20 [error] 33#33: *8 open() "/home/docbonanno/static/static/admin/js/nav_sidebar.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/static/admin/js/nav_sidebar.js HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 19:40:17 [error] 35#35: *13 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 19:40:33 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/03/15 19:40:33 [notice] 28#28: gracefully shutting down
+2026/03/15 19:40:33 [notice] 29#29: gracefully shutting down
+2026/03/15 19:40:33 [notice] 35#35: gracefully shutting down
+2026/03/15 19:40:33 [notice] 33#33: gracefully shutting down
+2026/03/15 19:40:33 [notice] 34#34: gracefully shutting down
+2026/03/15 19:40:33 [notice] 32#32: gracefully shutting down
+2026/03/15 19:40:33 [notice] 30#30: gracefully shutting down
+2026/03/15 19:40:33 [notice] 28#28: exiting
+2026/03/15 19:40:33 [notice] 31#31: gracefully shutting down
+2026/03/15 19:40:33 [notice] 31#31: exiting
+2026/03/15 19:40:33 [notice] 29#29: exiting
+2026/03/15 19:40:33 [notice] 35#35: exiting
+2026/03/15 19:40:33 [notice] 33#33: exiting
+2026/03/15 19:40:33 [notice] 34#34: exiting
+2026/03/15 19:40:33 [notice] 32#32: exiting
+2026/03/15 19:40:33 [notice] 30#30: exiting
+2026/03/15 19:40:33 [notice] 28#28: exit
+2026/03/15 19:40:33 [notice] 31#31: exit
+2026/03/15 19:40:33 [notice] 29#29: exit
+2026/03/15 19:40:33 [notice] 35#35: exit
+2026/03/15 19:40:33 [notice] 33#33: exit
+2026/03/15 19:40:33 [notice] 34#34: exit
+2026/03/15 19:40:33 [notice] 32#32: exit
+2026/03/15 19:40:33 [notice] 30#30: exit
+2026/03/15 19:40:33 [notice] 1#1: signal 17 (SIGCHLD) received from 32
+2026/03/15 19:40:33 [notice] 1#1: worker process 32 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:40:33 [notice] 1#1: signal 17 (SIGCHLD) received from 28
+2026/03/15 19:40:33 [notice] 1#1: worker process 28 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: worker process 33 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:40:33 [notice] 1#1: signal 17 (SIGCHLD) received from 33
+2026/03/15 19:40:33 [notice] 1#1: worker process 34 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: worker process 29 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: worker process 31 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: worker process 35 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: worker process 30 exited with code 0
+2026/03/15 19:40:33 [notice] 1#1: exit
+2026/03/15 19:42:14 [notice] 1#1: using the "epoll" event method
+2026/03/15 19:42:14 [notice] 1#1: nginx/1.28.2
+2026/03/15 19:42:14 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/03/15 19:42:14 [notice] 1#1: OS: Linux 6.12.72-linuxkit
+2026/03/15 19:42:14 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/03/15 19:42:14 [notice] 1#1: start worker processes
+2026/03/15 19:42:14 [notice] 1#1: start worker process 28
+2026/03/15 19:42:14 [notice] 1#1: start worker process 29
+2026/03/15 19:42:14 [notice] 1#1: start worker process 30
+2026/03/15 19:42:14 [notice] 1#1: start worker process 31
+2026/03/15 19:42:14 [notice] 1#1: start worker process 32
+2026/03/15 19:42:14 [notice] 1#1: start worker process 33
+2026/03/15 19:42:14 [notice] 1#1: start worker process 34
+2026/03/15 19:42:14 [notice] 1#1: start worker process 35
+2026/03/15 19:42:31 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/03/15 19:42:31 [notice] 28#28: gracefully shutting down
+2026/03/15 19:42:31 [notice] 30#30: gracefully shutting down
+2026/03/15 19:42:31 [notice] 30#30: exiting
+2026/03/15 19:42:31 [notice] 32#32: gracefully shutting down
+2026/03/15 19:42:31 [notice] 32#32: exiting
+2026/03/15 19:42:31 [notice] 33#33: gracefully shutting down
+2026/03/15 19:42:31 [notice] 33#33: exiting
+2026/03/15 19:42:31 [notice] 29#29: gracefully shutting down
+2026/03/15 19:42:31 [notice] 29#29: exiting
+2026/03/15 19:42:31 [notice] 31#31: gracefully shutting down
+2026/03/15 19:42:31 [notice] 31#31: exiting
+2026/03/15 19:42:31 [notice] 35#35: gracefully shutting down
+2026/03/15 19:42:31 [notice] 35#35: exiting
+2026/03/15 19:42:31 [notice] 34#34: gracefully shutting down
+2026/03/15 19:42:31 [notice] 28#28: exiting
+2026/03/15 19:42:31 [notice] 28#28: exit
+2026/03/15 19:42:31 [notice] 30#30: exit
+2026/03/15 19:42:31 [notice] 32#32: exit
+2026/03/15 19:42:31 [notice] 33#33: exit
+2026/03/15 19:42:31 [notice] 29#29: exit
+2026/03/15 19:42:31 [notice] 31#31: exit
+2026/03/15 19:42:31 [notice] 35#35: exit
+2026/03/15 19:42:31 [notice] 34#34: exiting
+2026/03/15 19:42:31 [notice] 34#34: exit
+2026/03/15 19:42:31 [notice] 1#1: signal 17 (SIGCHLD) received from 32
+2026/03/15 19:42:31 [notice] 1#1: worker process 32 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: worker process 33 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: worker process 35 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:42:31 [notice] 1#1: signal 17 (SIGCHLD) received from 35
+2026/03/15 19:42:31 [notice] 1#1: signal 17 (SIGCHLD) received from 28
+2026/03/15 19:42:31 [notice] 1#1: worker process 28 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: worker process 30 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: worker process 31 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:42:31 [notice] 1#1: signal 17 (SIGCHLD) received from 31
+2026/03/15 19:42:31 [notice] 1#1: signal 17 (SIGCHLD) received from 34
+2026/03/15 19:42:31 [notice] 1#1: worker process 29 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: worker process 34 exited with code 0
+2026/03/15 19:42:31 [notice] 1#1: exit
+2026/03/15 19:42:51 [notice] 1#1: using the "epoll" event method
+2026/03/15 19:42:51 [notice] 1#1: nginx/1.28.2
+2026/03/15 19:42:51 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/03/15 19:42:51 [notice] 1#1: OS: Linux 6.12.72-linuxkit
+2026/03/15 19:42:51 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/03/15 19:42:51 [notice] 1#1: start worker processes
+2026/03/15 19:42:51 [notice] 1#1: start worker process 28
+2026/03/15 19:42:51 [notice] 1#1: start worker process 29
+2026/03/15 19:42:51 [notice] 1#1: start worker process 30
+2026/03/15 19:42:51 [notice] 1#1: start worker process 31
+2026/03/15 19:42:51 [notice] 1#1: start worker process 32
+2026/03/15 19:42:51 [notice] 1#1: start worker process 33
+2026/03/15 19:42:51 [notice] 1#1: start worker process 34
+2026/03/15 19:42:51 [notice] 1#1: start worker process 35
+2026/03/15 19:44:58 [error] 28#28: *1 open() "/home/docbonanno/static/admin/css/base.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/base.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:44:58 [error] 29#29: *4 open() "/home/docbonanno/static/admin/css/responsive.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/responsive.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:44:58 [error] 32#32: *8 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:44:58 [error] 30#30: *5 open() "/home/docbonanno/static/admin/css/dark_mode.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/dark_mode.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:44:58 [error] 33#33: *7 open() "/home/docbonanno/static/admin/css/nav_sidebar.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/nav_sidebar.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:44:58 [error] 31#31: *6 open() "/home/docbonanno/static/admin/js/theme.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/theme.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:44:58 [error] 31#31: *6 open() "/home/docbonanno/static/admin/js/nav_sidebar.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/nav_sidebar.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:45:24 [error] 31#31: *6 open() "/home/docbonanno/static/admin/css/base.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/base.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:45:24 [error] 32#32: *8 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:45:24 [error] 33#33: *7 open() "/home/docbonanno/static/admin/css/dark_mode.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/dark_mode.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:45:24 [error] 30#30: *5 open() "/home/docbonanno/static/admin/css/nav_sidebar.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/nav_sidebar.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:45:24 [error] 29#29: *4 open() "/home/docbonanno/static/admin/css/responsive.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/responsive.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:45:24 [error] 28#28: *1 open() "/home/docbonanno/static/admin/js/theme.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/theme.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:45:24 [error] 28#28: *1 open() "/home/docbonanno/static/admin/js/nav_sidebar.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/nav_sidebar.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:47:25 [notice] 50#50: signal process started
+2026/03/15 19:47:25 [notice] 1#1: signal 1 (SIGHUP) received from 50, reconfiguring
+2026/03/15 19:47:25 [notice] 1#1: reconfiguring
+2026/03/15 19:47:25 [notice] 1#1: using the "epoll" event method
+2026/03/15 19:47:25 [notice] 1#1: start worker processes
+2026/03/15 19:47:25 [notice] 1#1: start worker process 51
+2026/03/15 19:47:25 [notice] 1#1: start worker process 52
+2026/03/15 19:47:25 [notice] 1#1: start worker process 53
+2026/03/15 19:47:25 [notice] 1#1: start worker process 54
+2026/03/15 19:47:25 [notice] 1#1: start worker process 55
+2026/03/15 19:47:25 [notice] 1#1: start worker process 56
+2026/03/15 19:47:25 [notice] 1#1: start worker process 57
+2026/03/15 19:47:25 [notice] 1#1: start worker process 58
+2026/03/15 19:47:26 [notice] 28#28: gracefully shutting down
+2026/03/15 19:47:26 [notice] 35#35: gracefully shutting down
+2026/03/15 19:47:26 [notice] 29#29: gracefully shutting down
+2026/03/15 19:47:26 [notice] 35#35: exiting
+2026/03/15 19:47:26 [notice] 30#30: gracefully shutting down
+2026/03/15 19:47:26 [notice] 35#35: exit
+2026/03/15 19:47:26 [notice] 31#31: gracefully shutting down
+2026/03/15 19:47:26 [notice] 31#31: exiting
+2026/03/15 19:47:26 [notice] 32#32: gracefully shutting down
+2026/03/15 19:47:26 [notice] 33#33: gracefully shutting down
+2026/03/15 19:47:26 [notice] 34#34: gracefully shutting down
+2026/03/15 19:47:26 [notice] 28#28: exiting
+2026/03/15 19:47:26 [notice] 29#29: exiting
+2026/03/15 19:47:26 [notice] 28#28: exit
+2026/03/15 19:47:26 [notice] 30#30: exiting
+2026/03/15 19:47:26 [notice] 31#31: exit
+2026/03/15 19:47:26 [notice] 32#32: exiting
+2026/03/15 19:47:26 [notice] 33#33: exiting
+2026/03/15 19:47:26 [notice] 34#34: exiting
+2026/03/15 19:47:26 [notice] 29#29: exit
+2026/03/15 19:47:26 [notice] 30#30: exit
+2026/03/15 19:47:26 [notice] 32#32: exit
+2026/03/15 19:47:26 [notice] 33#33: exit
+2026/03/15 19:47:26 [notice] 34#34: exit
+2026/03/15 19:47:26 [notice] 1#1: signal 17 (SIGCHLD) received from 35
+2026/03/15 19:47:26 [notice] 1#1: worker process 35 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:47:26 [notice] 1#1: signal 17 (SIGCHLD) received from 31
+2026/03/15 19:47:26 [notice] 1#1: worker process 31 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:47:26 [notice] 1#1: signal 17 (SIGCHLD) received from 28
+2026/03/15 19:47:26 [notice] 1#1: worker process 28 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: worker process 29 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: worker process 30 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: worker process 33 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:47:26 [notice] 1#1: signal 17 (SIGCHLD) received from 30
+2026/03/15 19:47:26 [notice] 1#1: signal 17 (SIGCHLD) received from 32
+2026/03/15 19:47:26 [notice] 1#1: worker process 32 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:47:26 [notice] 1#1: signal 17 (SIGCHLD) received from 34
+2026/03/15 19:47:26 [notice] 1#1: worker process 34 exited with code 0
+2026/03/15 19:47:26 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:47:38 [error] 51#51: *10 open() "/home/docbonanno/static/admin/css/base.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/base.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:47:38 [error] 52#52: *13 open() "/home/docbonanno/static/admin/js/theme.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/theme.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:47:38 [error] 53#53: *12 open() "/home/docbonanno/static/admin/css/dark_mode.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/dark_mode.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:47:38 [error] 53#53: *12 open() "/home/docbonanno/static/admin/css/nav_sidebar.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/nav_sidebar.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:47:38 [error] 51#51: *10 open() "/home/docbonanno/static/admin/css/responsive.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/responsive.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:47:38 [error] 52#52: *13 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:47:38 [error] 52#52: *13 open() "/home/docbonanno/static/admin/js/nav_sidebar.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/nav_sidebar.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:04 [notice] 75#75: signal process started
+2026/03/15 19:49:04 [notice] 1#1: signal 1 (SIGHUP) received from 75, reconfiguring
+2026/03/15 19:49:04 [notice] 1#1: reconfiguring
+2026/03/15 19:49:04 [notice] 1#1: using the "epoll" event method
+2026/03/15 19:49:04 [notice] 1#1: start worker processes
+2026/03/15 19:49:04 [notice] 1#1: start worker process 76
+2026/03/15 19:49:04 [notice] 1#1: start worker process 77
+2026/03/15 19:49:04 [notice] 1#1: start worker process 78
+2026/03/15 19:49:04 [notice] 1#1: start worker process 79
+2026/03/15 19:49:04 [notice] 1#1: start worker process 80
+2026/03/15 19:49:04 [notice] 1#1: start worker process 81
+2026/03/15 19:49:04 [notice] 1#1: start worker process 82
+2026/03/15 19:49:04 [notice] 1#1: start worker process 83
+2026/03/15 19:49:04 [notice] 51#51: gracefully shutting down
+2026/03/15 19:49:04 [notice] 58#58: gracefully shutting down
+2026/03/15 19:49:04 [notice] 51#51: exiting
+2026/03/15 19:49:04 [notice] 52#52: gracefully shutting down
+2026/03/15 19:49:04 [notice] 51#51: exit
+2026/03/15 19:49:04 [notice] 53#53: gracefully shutting down
+2026/03/15 19:49:04 [notice] 53#53: exiting
+2026/03/15 19:49:04 [notice] 54#54: gracefully shutting down
+2026/03/15 19:49:04 [notice] 54#54: exiting
+2026/03/15 19:49:04 [notice] 55#55: gracefully shutting down
+2026/03/15 19:49:04 [notice] 55#55: exiting
+2026/03/15 19:49:04 [notice] 56#56: gracefully shutting down
+2026/03/15 19:49:04 [notice] 57#57: gracefully shutting down
+2026/03/15 19:49:04 [notice] 58#58: exiting
+2026/03/15 19:49:04 [notice] 57#57: exiting
+2026/03/15 19:49:04 [notice] 52#52: exiting
+2026/03/15 19:49:04 [notice] 53#53: exit
+2026/03/15 19:49:04 [notice] 54#54: exit
+2026/03/15 19:49:04 [notice] 55#55: exit
+2026/03/15 19:49:04 [notice] 56#56: exiting
+2026/03/15 19:49:04 [notice] 58#58: exit
+2026/03/15 19:49:04 [notice] 56#56: exit
+2026/03/15 19:49:04 [notice] 57#57: exit
+2026/03/15 19:49:04 [notice] 52#52: exit
+2026/03/15 19:49:04 [notice] 1#1: signal 17 (SIGCHLD) received from 51
+2026/03/15 19:49:04 [notice] 1#1: worker process 51 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:49:04 [notice] 1#1: signal 17 (SIGCHLD) received from 54
+2026/03/15 19:49:04 [notice] 1#1: worker process 53 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: worker process 54 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:49:04 [notice] 1#1: signal 17 (SIGCHLD) received from 56
+2026/03/15 19:49:04 [notice] 1#1: worker process 56 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: worker process 58 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:49:04 [notice] 1#1: signal 17 (SIGCHLD) received from 55
+2026/03/15 19:49:04 [notice] 1#1: worker process 52 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: worker process 55 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:49:04 [notice] 1#1: signal 17 (SIGCHLD) received from 57
+2026/03/15 19:49:04 [notice] 1#1: worker process 57 exited with code 0
+2026/03/15 19:49:04 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:49:21 [error] 76#76: *14 open() "/home/docbonanno/static/admin/css/base.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/base.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:21 [error] 77#77: *17 open() "/home/docbonanno/static/admin/css/responsive.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/responsive.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:21 [error] 80#80: *20 open() "/home/docbonanno/static/admin/js/theme.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/theme.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:21 [error] 78#78: *16 open() "/home/docbonanno/static/admin/css/dark_mode.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/dark_mode.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:21 [error] 79#79: *18 open() "/home/docbonanno/static/admin/css/nav_sidebar.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/nav_sidebar.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:21 [error] 80#80: *19 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:21 [error] 80#80: *19 open() "/home/docbonanno/static/admin/js/nav_sidebar.js" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/js/nav_sidebar.js HTTP/1.1", host: "dev1.docbonanno.local", referrer: "http://dev1.docbonanno.local/admin/login/?next=/admin/"
+2026/03/15 19:49:37 [error] 80#80: *19 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 19:50:16 [notice] 85#85: signal process started
+2026/03/15 19:50:16 [notice] 1#1: signal 1 (SIGHUP) received from 85, reconfiguring
+2026/03/15 19:50:16 [notice] 1#1: reconfiguring
+2026/03/15 19:50:16 [notice] 1#1: using the "epoll" event method
+2026/03/15 19:50:16 [notice] 1#1: start worker processes
+2026/03/15 19:50:16 [notice] 1#1: start worker process 86
+2026/03/15 19:50:16 [notice] 1#1: start worker process 87
+2026/03/15 19:50:16 [notice] 1#1: start worker process 88
+2026/03/15 19:50:16 [notice] 1#1: start worker process 89
+2026/03/15 19:50:16 [notice] 1#1: start worker process 90
+2026/03/15 19:50:16 [notice] 1#1: start worker process 91
+2026/03/15 19:50:16 [notice] 1#1: start worker process 92
+2026/03/15 19:50:16 [notice] 1#1: start worker process 93
+2026/03/15 19:50:16 [notice] 76#76: gracefully shutting down
+2026/03/15 19:50:16 [notice] 76#76: exiting
+2026/03/15 19:50:16 [notice] 83#83: gracefully shutting down
+2026/03/15 19:50:16 [notice] 77#77: gracefully shutting down
+2026/03/15 19:50:16 [notice] 78#78: gracefully shutting down
+2026/03/15 19:50:16 [notice] 78#78: exiting
+2026/03/15 19:50:16 [notice] 79#79: gracefully shutting down
+2026/03/15 19:50:16 [notice] 80#80: gracefully shutting down
+2026/03/15 19:50:16 [notice] 79#79: exiting
+2026/03/15 19:50:16 [notice] 82#82: gracefully shutting down
+2026/03/15 19:50:16 [notice] 81#81: gracefully shutting down
+2026/03/15 19:50:16 [notice] 76#76: exit
+2026/03/15 19:50:16 [notice] 83#83: exiting
+2026/03/15 19:50:16 [notice] 77#77: exiting
+2026/03/15 19:50:16 [notice] 78#78: exit
+2026/03/15 19:50:16 [notice] 80#80: exiting
+2026/03/15 19:50:16 [notice] 79#79: exit
+2026/03/15 19:50:16 [notice] 82#82: exiting
+2026/03/15 19:50:16 [notice] 81#81: exiting
+2026/03/15 19:50:16 [notice] 83#83: exit
+2026/03/15 19:50:16 [notice] 77#77: exit
+2026/03/15 19:50:16 [notice] 80#80: exit
+2026/03/15 19:50:16 [notice] 82#82: exit
+2026/03/15 19:50:16 [notice] 81#81: exit
+2026/03/15 19:50:16 [notice] 1#1: signal 17 (SIGCHLD) received from 76
+2026/03/15 19:50:16 [notice] 1#1: worker process 76 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: worker process 79 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: worker process 80 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: worker process 81 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:50:16 [notice] 1#1: signal 17 (SIGCHLD) received from 80
+2026/03/15 19:50:16 [notice] 1#1: signal 17 (SIGCHLD) received from 83
+2026/03/15 19:50:16 [notice] 1#1: worker process 78 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: worker process 77 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: worker process 83 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:50:16 [notice] 1#1: signal 17 (SIGCHLD) received from 77
+2026/03/15 19:50:16 [notice] 1#1: signal 17 (SIGCHLD) received from 82
+2026/03/15 19:50:16 [notice] 1#1: worker process 82 exited with code 0
+2026/03/15 19:50:16 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:50:23 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/03/15 19:50:23 [notice] 86#86: gracefully shutting down
+2026/03/15 19:50:23 [notice] 93#93: gracefully shutting down
+2026/03/15 19:50:23 [notice] 87#87: gracefully shutting down
+2026/03/15 19:50:23 [notice] 87#87: exiting
+2026/03/15 19:50:23 [notice] 88#88: gracefully shutting down
+2026/03/15 19:50:23 [notice] 91#91: gracefully shutting down
+2026/03/15 19:50:23 [notice] 92#92: gracefully shutting down
+2026/03/15 19:50:23 [notice] 89#89: gracefully shutting down
+2026/03/15 19:50:23 [notice] 90#90: gracefully shutting down
+2026/03/15 19:50:23 [notice] 90#90: exiting
+2026/03/15 19:50:23 [notice] 86#86: exiting
+2026/03/15 19:50:23 [notice] 93#93: exiting
+2026/03/15 19:50:23 [notice] 87#87: exit
+2026/03/15 19:50:23 [notice] 88#88: exiting
+2026/03/15 19:50:23 [notice] 88#88: exit
+2026/03/15 19:50:23 [notice] 91#91: exiting
+2026/03/15 19:50:23 [notice] 92#92: exiting
+2026/03/15 19:50:23 [notice] 92#92: exit
+2026/03/15 19:50:23 [notice] 89#89: exiting
+2026/03/15 19:50:23 [notice] 89#89: exit
+2026/03/15 19:50:23 [notice] 90#90: exit
+2026/03/15 19:50:23 [notice] 86#86: exit
+2026/03/15 19:50:23 [notice] 93#93: exit
+2026/03/15 19:50:23 [notice] 91#91: exit
+2026/03/15 19:50:23 [notice] 1#1: signal 17 (SIGCHLD) received from 90
+2026/03/15 19:50:23 [notice] 1#1: worker process 90 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: worker process 87 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: worker process 91 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: worker process 92 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: worker process 93 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:50:23 [notice] 1#1: signal 17 (SIGCHLD) received from 93
+2026/03/15 19:50:23 [notice] 1#1: signal 17 (SIGCHLD) received from 88
+2026/03/15 19:50:23 [notice] 1#1: worker process 88 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: worker process 89 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 19:50:23 [notice] 1#1: signal 17 (SIGCHLD) received from 89
+2026/03/15 19:50:23 [notice] 1#1: signal 17 (SIGCHLD) received from 86
+2026/03/15 19:50:23 [notice] 1#1: worker process 86 exited with code 0
+2026/03/15 19:50:23 [notice] 1#1: exit
+2026/03/15 19:50:23 [notice] 1#1: using the "epoll" event method
+2026/03/15 19:50:23 [notice] 1#1: nginx/1.28.2
+2026/03/15 19:50:23 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/03/15 19:50:23 [notice] 1#1: OS: Linux 6.12.72-linuxkit
+2026/03/15 19:50:23 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/03/15 19:50:23 [notice] 1#1: start worker processes
+2026/03/15 19:50:23 [notice] 1#1: start worker process 28
+2026/03/15 19:50:23 [notice] 1#1: start worker process 29
+2026/03/15 19:50:23 [notice] 1#1: start worker process 30
+2026/03/15 19:50:23 [notice] 1#1: start worker process 31
+2026/03/15 19:50:23 [notice] 1#1: start worker process 32
+2026/03/15 19:50:23 [notice] 1#1: start worker process 33
+2026/03/15 19:50:23 [notice] 1#1: start worker process 34
+2026/03/15 19:50:23 [notice] 1#1: start worker process 35
+2026/03/15 19:50:49 [error] 28#28: *1 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 19:52:57 [error] 29#29: *2 open() "/home/docbonanno/static/admin/css/login.css" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/admin/css/login.css HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 19:54:01 [error] 29#29: *2 directory index of "/home/docbonanno/static/" is forbidden, client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/ HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 19:55:43 [error] 30#30: *3 open() "/home/docbonanno/static/test.txt" failed (2: No such file or directory), client: 151.101.0.223, server: dev1.docbonanno.local, request: "GET /static/test.txt HTTP/1.1", host: "dev1.docbonanno.local"
+2026/03/15 20:00:41 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2026/03/15 20:00:41 [notice] 28#28: gracefully shutting down
+2026/03/15 20:00:41 [notice] 31#31: gracefully shutting down
+2026/03/15 20:00:41 [notice] 30#30: gracefully shutting down
+2026/03/15 20:00:41 [notice] 30#30: exiting
+2026/03/15 20:00:41 [notice] 33#33: gracefully shutting down
+2026/03/15 20:00:41 [notice] 29#29: gracefully shutting down
+2026/03/15 20:00:41 [notice] 35#35: gracefully shutting down
+2026/03/15 20:00:41 [notice] 32#32: gracefully shutting down
+2026/03/15 20:00:41 [notice] 35#35: exiting
+2026/03/15 20:00:41 [notice] 34#34: gracefully shutting down
+2026/03/15 20:00:41 [notice] 28#28: exiting
+2026/03/15 20:00:41 [notice] 31#31: exiting
+2026/03/15 20:00:41 [notice] 30#30: exit
+2026/03/15 20:00:41 [notice] 33#33: exiting
+2026/03/15 20:00:41 [notice] 29#29: exiting
+2026/03/15 20:00:41 [notice] 29#29: exit
+2026/03/15 20:00:41 [notice] 32#32: exiting
+2026/03/15 20:00:41 [notice] 35#35: exit
+2026/03/15 20:00:41 [notice] 34#34: exiting
+2026/03/15 20:00:41 [notice] 34#34: exit
+2026/03/15 20:00:41 [notice] 28#28: exit
+2026/03/15 20:00:41 [notice] 31#31: exit
+2026/03/15 20:00:41 [notice] 33#33: exit
+2026/03/15 20:00:41 [notice] 32#32: exit
+2026/03/15 20:00:41 [notice] 1#1: signal 17 (SIGCHLD) received from 34
+2026/03/15 20:00:41 [notice] 1#1: worker process 28 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: worker process 30 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: worker process 34 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: worker process 33 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: worker process 35 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 20:00:41 [notice] 1#1: signal 17 (SIGCHLD) received from 35
+2026/03/15 20:00:41 [notice] 1#1: signal 17 (SIGCHLD) received from 32
+2026/03/15 20:00:41 [notice] 1#1: worker process 32 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: signal 29 (SIGIO) received
+2026/03/15 20:00:41 [notice] 1#1: signal 17 (SIGCHLD) received from 29
+2026/03/15 20:00:41 [notice] 1#1: worker process 29 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: worker process 31 exited with code 0
+2026/03/15 20:00:41 [notice] 1#1: exit
+2026/03/15 20:01:35 [notice] 1#1: using the "epoll" event method
+2026/03/15 20:01:35 [notice] 1#1: nginx/1.28.2
+2026/03/15 20:01:35 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/03/15 20:01:35 [notice] 1#1: OS: Linux 6.12.72-linuxkit
+2026/03/15 20:01:35 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/03/15 20:01:35 [notice] 1#1: start worker processes
+2026/03/15 20:01:35 [notice] 1#1: start worker process 28
+2026/03/15 20:01:35 [notice] 1#1: start worker process 29
+2026/03/15 20:01:35 [notice] 1#1: start worker process 30
+2026/03/15 20:01:35 [notice] 1#1: start worker process 31
+2026/03/15 20:01:35 [notice] 1#1: start worker process 32
+2026/03/15 20:01:35 [notice] 1#1: start worker process 33
+2026/03/15 20:01:35 [notice] 1#1: start worker process 34
+2026/03/15 20:01:35 [notice] 1#1: start worker process 35

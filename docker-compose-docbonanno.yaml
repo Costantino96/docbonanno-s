@@ -1,0 +1,68 @@
+services:
+
+  bonanno:
+    container_name: "docbonanno"
+    build: "./net.docbonanno"
+    image: "docbonanno/docbonanno:1.0"
+    restart: always
+    expose:
+      - "3001"
+    volumes:
+      - "./net.docbonanno:/home/docbonanno"
+      - "./net.docbonanno.uwsgi/sites:/etc/uwsgi/sites"
+      - "./net.docbonanno.uwsgi/log:/var/log/uwsgi"
+    networks:
+      - service
+
+  bonanno-nginx:
+    container_name: "docbonanno-nginx"
+    build: ./net.docbonanno.nginx
+    image: docbonanno/docbonanno-nginx
+    restart: always
+    ports:
+      - "80:80"
+    extra_hosts:
+      - "dev1.docbonanno.local:127.0.0.1"
+    volumes:
+      - ./net.docbonanno/static:/home/docbonanno/static
+      - ./net.docbonanno.nginx/conf/nginx.conf:/etc/nginx/nginx.conf
+      - ./net.docbonanno.nginx/sites-available/default.conf:/etc/nginx/conf.d/default.conf
+      - ./net.docbonanno.nginx/log:/var/log/nginx
+    networks:
+      - service
+    depends_on:
+      - bonanno
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: "32M"
+
+  docbonanno-db-psql:
+    container_name: "docbonanno-db-psql"
+    platform: linux/x86_64
+    image: postgres:14-alpine
+    restart: always
+    command:
+      - "postgres"
+      - "-c"
+      - "max_wal_size=2GB"
+      - "-c"
+      - "checkpoint_timeout=15min"
+      - "-c"
+      - "checkpoint_completion_target=0.9"
+    volumes:
+      - ../volumes/docbonanno.data/postgres/data:/var/lib/postgresql/data:delegated
+    environment:
+      POSTGRES_DB: docbonanno-db
+      POSTGRES_USER: docbonanno
+      POSTGRES_PASSWORD: docbonanno
+    depends_on:
+      - bonanno
+    networks:
+      - service
+
+networks:
+
+  service:
+    name: bonanno-net-service

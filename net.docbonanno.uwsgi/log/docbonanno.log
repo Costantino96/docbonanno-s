@@ -1,0 +1,1117 @@
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 21:58:28 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 041f56a8a3ff
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address :49152 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff8578d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 145840 bytes (142 KB) for 1 cores
+*** Operational MODE: single process ***
+Traceback (most recent call last):
+  File "/home/docbonanno/docbonanno/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/usr/local/lib/python3.12/site-packages/django/__init__.py", line 19, in setup
+    configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 81, in __getattr__
+    self._setup(name)
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 68, in _setup
+    self._wrapped = Settings(settings_module)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 166, in __init__
+    mod = importlib.import_module(self.SETTINGS_MODULE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'docbonanno'
+unable to load app 0 (mountpoint='') (callable not found or import error)
+*** no app loaded. GAME OVER ***
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 21:59:26 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 041f56a8a3ff
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address :49152 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffffbb3cd988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 145840 bytes (142 KB) for 1 cores
+*** Operational MODE: single process ***
+Traceback (most recent call last):
+  File "/home/docbonanno/docbonanno/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/usr/local/lib/python3.12/site-packages/django/__init__.py", line 19, in setup
+    configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 81, in __getattr__
+    self._setup(name)
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 68, in _setup
+    self._wrapped = Settings(settings_module)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 166, in __init__
+    mod = importlib.import_module(self.SETTINGS_MODULE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'docbonanno'
+unable to load app 0 (mountpoint='') (callable not found or import error)
+*** no app loaded. GAME OVER ***
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 22:02:37 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 041f56a8a3ff
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address :49152 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff7ef5d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 145840 bytes (142 KB) for 1 cores
+*** Operational MODE: single process ***
+Traceback (most recent call last):
+  File "/home/docbonanno/docbonanno/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/usr/local/lib/python3.12/site-packages/django/__init__.py", line 19, in setup
+    configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 81, in __getattr__
+    self._setup(name)
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 68, in _setup
+    self._wrapped = Settings(settings_module)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/conf/__init__.py", line 166, in __init__
+    mod = importlib.import_module(self.SETTINGS_MODULE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'docbonanno'
+unable to load app 0 (mountpoint='') (callable not found or import error)
+*** no app loaded. GAME OVER ***
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 22:37:13 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 8791a8ce5f58
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address :49152 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff92b3d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 145840 bytes (142 KB) for 1 cores
+*** Operational MODE: single process ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff92b3d988 pid: 1382 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 1382)
+spawned uWSGI worker 1 (pid: 1392, cores: 1)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 1 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 22:38:48 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 8791a8ce5f58
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address :49152 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9786d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 145840 bytes (142 KB) for 1 cores
+*** Operational MODE: single process ***
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0xffff9786d988 pid: 2436 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 2436)
+spawned uWSGI worker 1 (pid: 2448, cores: 1)
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 22:47:40 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9643d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff9643d988 pid: 1088 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 1088)
+spawned uWSGI worker 1 (pid: 1098, cores: 1)
+spawned uWSGI worker 2 (pid: 1099, cores: 1)
+Invalid HTTP_HOST header: 'dev1.docbonanno.local'. You may need to add 'dev1.docbonanno.local' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'dev1.docbonanno.local'. You may need to add 'dev1.docbonanno.local' to ALLOWED_HOSTS.
+[pid: 1098|app: 0|req: 1/1] 151.101.0.223 () {44 vars in 793 bytes} [Thu Mar 12 22:47:55 2026] GET / => generated 58591 bytes in 24 msecs (HTTP/1.1 400) 4 headers in 172 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 1 seconds
+worker 2 buried after 1 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 22:48:13 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9559d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0xffff9559d988 pid: 1550 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 1550)
+spawned uWSGI worker 1 (pid: 1564, cores: 1)
+spawned uWSGI worker 2 (pid: 1565, cores: 1)
+[pid: 1564|app: 0|req: 1/1] 151.101.0.223 () {48 vars in 846 bytes} [Thu Mar 12 22:48:14 2026] GET / => generated 12068 bytes in 10 msecs (HTTP/1.1 200) 6 headers in 209 bytes (1 switches on core 0)
+[pid: 1565|app: 0|req: 1/2] 151.101.0.223 () {44 vars in 803 bytes} [Thu Mar 12 22:48:22 2026] GET /admin => generated 0 bytes in 13 msecs (HTTP/1.1 301) 5 headers in 197 bytes (1 switches on core 0)
+[pid: 1564|app: 0|req: 2/3] 151.101.0.223 () {44 vars in 805 bytes} [Thu Mar 12 22:48:22 2026] GET /admin/ => generated 0 bytes in 4 msecs (HTTP/1.1 302) 10 headers in 372 bytes (1 switches on core 0)
+[pid: 1565|app: 0|req: 2/4] 151.101.0.223 () {44 vars in 842 bytes} [Thu Mar 12 22:48:22 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 19 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 1564|app: 0|req: 3/5] 151.101.0.223 () {48 vars in 932 bytes} [Thu Mar 12 22:48:27 2026] GET /admin/ => generated 0 bytes in 2 msecs (HTTP/1.1 302) 10 headers in 372 bytes (1 switches on core 0)
+[pid: 1565|app: 0|req: 3/6] 151.101.0.223 () {48 vars in 969 bytes} [Thu Mar 12 22:48:27 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 2 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 1564|app: 0|req: 4/7] 151.101.0.223 () {48 vars in 932 bytes} [Thu Mar 12 22:48:28 2026] GET /admin/ => generated 0 bytes in 1 msecs (HTTP/1.1 302) 10 headers in 372 bytes (1 switches on core 0)
+[pid: 1565|app: 0|req: 4/8] 151.101.0.223 () {48 vars in 969 bytes} [Thu Mar 12 22:48:28 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 4 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+Internal Server Error: /admin/login/
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: relation "auth_user" does not exist
+LINE 1: ...user"."is_active", "auth_user"."date_joined" FROM "auth_user...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/decorators/cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/contrib/admin/sites.py", line 449, in login
+    return LoginView.as_view(**defaults)(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/decorators/debug.py", line 143, in sensitive_post_parameters_wrapper
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/decorators/cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/contrib/auth/views.py", line 89, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/generic/base.py", line 144, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/generic/edit.py", line 150, in post
+    if form.is_valid():
+       ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/forms/forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/forms/forms.py", line 201, in errors
+    self.full_clean()
+  File "/usr/local/lib/python3.12/site-packages/django/forms/forms.py", line 338, in full_clean
+    self._clean_form()
+  File "/usr/local/lib/python3.12/site-packages/django/forms/forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/decorators/debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/contrib/auth/forms.py", line 366, in clean
+    self.user_cache = authenticate(
+                      ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/views/decorators/debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/contrib/auth/__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/contrib/auth/backends.py", line 65, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/contrib/auth/base_user.py", line 37, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/models/query.py", line 631, in get
+    num = len(clone)
+          ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/models/query.py", line 368, in __len__
+    self._fetch_all()
+  File "/usr/local/lib/python3.12/site-packages/django/db/models/query.py", line 1954, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/models/query.py", line 93, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+  File "/usr/local/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/usr/local/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: relation "auth_user" does not exist
+LINE 1: ...user"."is_active", "auth_user"."date_joined" FROM "auth_user...
+                                                             ^
+
+[pid: 1564|app: 0|req: 5/9] 151.101.0.223 () {56 vars in 1160 bytes} [Thu Mar 12 22:48:30 2026] POST /admin/login/?next=/admin/ => generated 234586 bytes in 121 msecs (HTTP/1.1 500) 7 headers in 243 bytes (2 switches on core 0)
+[pid: 1565|app: 0|req: 5/10] 151.101.0.223 () {48 vars in 969 bytes} [Thu Mar 12 22:48:32 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 4 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 1564|app: 0|req: 6/11] 151.101.0.223 () {48 vars in 969 bytes} [Thu Mar 12 22:48:33 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 25 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 1565|app: 0|req: 6/12] 151.101.0.223 () {46 vars in 899 bytes} [Thu Mar 12 22:48:36 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 5 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 1 seconds
+worker 2 buried after 1 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 22:51:51 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9affd988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff9affd988 pid: 4266 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 4266)
+spawned uWSGI worker 1 (pid: 4277, cores: 1)
+spawned uWSGI worker 2 (pid: 4278, cores: 1)
+[pid: 4277|app: 0|req: 1/1] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 22:51:52 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 38 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 4278|app: 0|req: 1/2] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 22:51:55 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 38 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 4277|app: 0|req: 2/3] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 22:51:56 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 4 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 4278|app: 0|req: 2/4] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 22:51:56 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 8 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 4277|app: 0|req: 3/5] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 22:51:56 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 5 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 4278|app: 0|req: 3/6] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 22:51:56 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 2 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 0 seconds
+worker 2 buried after 0 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 22:56:45 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9225d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff9225d988 pid: 7947 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 7947)
+spawned uWSGI worker 1 (pid: 7954, cores: 1)
+spawned uWSGI worker 2 (pid: 7955, cores: 1)
+[pid: 7954|app: 0|req: 1/1] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 22:56:56 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 38 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 0 seconds
+worker 2 buried after 0 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 23:03:11 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9080d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff9080d988 pid: 12219 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 12219)
+spawned uWSGI worker 1 (pid: 12242, cores: 1)
+spawned uWSGI worker 2 (pid: 12243, cores: 1)
+[pid: 12242|app: 0|req: 1/1] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 23:03:22 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 41 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 0 seconds
+worker 2 buried after 0 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 23:09:17 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff84f0d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+Traceback (most recent call last):
+  File "/home/docbonanno/docbonanno/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+    return WSGIHandler()
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+    self.load_middleware()
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+    middleware = import_string(middleware_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/module_loading.py", line 30, in import_string
+    return cached_import(module_path, class_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/module_loading.py", line 15, in cached_import
+    module = import_module(module_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/docbonanno/debug/middleware.py", line 2, in <module>
+    import debugpy
+ModuleNotFoundError: No module named 'debugpy'
+unable to load app 0 (mountpoint='') (callable not found or import error)
+*** no app loaded. GAME OVER ***
+*** Starting uWSGI 2.0.31 (64bit) on [Thu Mar 12 23:11:01 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9048d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff9048d988 pid: 17550 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 17550)
+spawned uWSGI worker 1 (pid: 17551, cores: 1)
+spawned uWSGI worker 2 (pid: 17552, cores: 1)
+'Settings' object has no attribute 'CODE_DEBUG'
+[pid: 17551|app: 0|req: 1/1] 151.101.0.223 () {50 vars in 952 bytes} [Thu Mar 12 23:11:14 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 39 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+'Settings' object has no attribute 'CODE_DEBUG'
+[pid: 17551|app: 0|req: 2/2] 151.101.0.223 () {46 vars in 850 bytes} [Sun Mar 15 19:23:44 2026] GET / => generated 12068 bytes in 23 msecs (HTTP/1.1 200) 6 headers in 209 bytes (1 switches on core 0)
+'Settings' object has no attribute 'CODE_DEBUG'
+[pid: 17552|app: 0|req: 1/3] 151.101.0.223 () {46 vars in 899 bytes} [Sun Mar 15 19:24:13 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 42 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 0 seconds
+worker 2 buried after 0 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 19:27:33 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: e6f6f210cdd6
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffffa0d1d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffffa0d1d988 pid: 41588 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 41588)
+spawned uWSGI worker 1 (pid: 41596, cores: 1)
+spawned uWSGI worker 2 (pid: 41597, cores: 1)
+[pid: 41596|app: 0|req: 1/1] 151.101.0.223 () {50 vars in 952 bytes} [Sun Mar 15 19:27:48 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 29 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+Not Found: /home/docbonanno/static/admin/js/nav_sidebar.js
+[pid: 41597|app: 0|req: 1/2] 151.101.0.223 () {46 vars in 942 bytes} [Sun Mar 15 19:30:01 2026] GET /home/docbonanno/static/admin/js/nav_sidebar.js => generated 2324 bytes in 27 msecs (HTTP/1.1 404) 6 headers in 215 bytes (1 switches on core 0)
+Not Found: /docbonanno/static/admin/js/nav_sidebar.js
+[pid: 41596|app: 0|req: 2/3] 151.101.0.223 () {46 vars in 932 bytes} [Sun Mar 15 19:30:07 2026] GET /docbonanno/static/admin/js/nav_sidebar.js => generated 2309 bytes in 7 msecs (HTTP/1.1 404) 6 headers in 215 bytes (1 switches on core 0)
+Not Found: /docbonanno/static/admin/js/nav_sidebar.js
+[pid: 41597|app: 0|req: 2/4] 151.101.0.223 () {50 vars in 985 bytes} [Sun Mar 15 19:37:54 2026] GET /docbonanno/static/admin/js/nav_sidebar.js => generated 2309 bytes in 9 msecs (HTTP/1.1 404) 6 headers in 215 bytes (1 switches on core 0)
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 19:43:45 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 0f3681e8c4b1
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff9065d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+Traceback (most recent call last):
+  File "/home/docbonanno/docbonanno/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+    return WSGIHandler()
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+    self.load_middleware()
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+    middleware = import_string(middleware_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/module_loading.py", line 30, in import_string
+    return cached_import(module_path, class_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/module_loading.py", line 15, in cached_import
+    module = import_module(module_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/docbonanno/debug/middleware.py", line 2, in <module>
+    import debugpy
+ModuleNotFoundError: No module named 'debugpy'
+unable to load app 0 (mountpoint='') (callable not found or import error)
+*** no app loaded. GAME OVER ***
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 19:44:30 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 0f3681e8c4b1
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff8147d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff8147d988 pid: 1984 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 1984)
+spawned uWSGI worker 1 (pid: 1989, cores: 1)
+spawned uWSGI worker 2 (pid: 1990, cores: 1)
+[pid: 1989|app: 0|req: 1/1] 151.101.0.223 () {46 vars in 850 bytes} [Sun Mar 15 19:44:45 2026] GET / => generated 12068 bytes in 17 msecs (HTTP/1.1 200) 6 headers in 209 bytes (1 switches on core 0)
+[pid: 1990|app: 0|req: 1/2] 151.101.0.223 () {46 vars in 899 bytes} [Sun Mar 15 19:44:57 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 30 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 0 seconds
+worker 2 buried after 0 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 19:45:23 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 0f3681e8c4b1
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffffb987d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0xffffb987d988 pid: 2733 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 2733)
+spawned uWSGI worker 1 (pid: 2743, cores: 1)
+spawned uWSGI worker 2 (pid: 2744, cores: 1)
+[pid: 2743|app: 0|req: 1/1] 151.101.0.223 () {50 vars in 952 bytes} [Sun Mar 15 19:45:24 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 30 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 2744|app: 0|req: 1/2] 151.101.0.223 () {50 vars in 952 bytes} [Sun Mar 15 19:47:38 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 43 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+[pid: 2743|app: 0|req: 2/3] 151.101.0.223 () {50 vars in 952 bytes} [Sun Mar 15 19:49:21 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 7 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+SIGINT/SIGTERM received...killing workers...
+worker 1 buried after 1 seconds
+worker 2 buried after 1 seconds
+goodbye to uWSGI.
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 19:52:46 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 0f3681e8c4b1
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffffa8d5d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffffa8d5d988 pid: 7512 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 7512)
+spawned uWSGI worker 1 (pid: 7521, cores: 1)
+spawned uWSGI worker 2 (pid: 7522, cores: 1)
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 20:02:01 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 4f53c55123e9
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff86d2d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+Traceback (most recent call last):
+  File "/home/docbonanno/docbonanno/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+    return WSGIHandler()
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+    self.load_middleware()
+  File "/usr/local/lib/python3.12/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+    middleware = import_string(middleware_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/module_loading.py", line 30, in import_string
+    return cached_import(module_path, class_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/django/utils/module_loading.py", line 15, in cached_import
+    module = import_module(module_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/docbonanno/debug/middleware.py", line 2, in <module>
+    import debugpy
+ModuleNotFoundError: No module named 'debugpy'
+unable to load app 0 (mountpoint='') (callable not found or import error)
+*** no app loaded. GAME OVER ***
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 20:02:12 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 4f53c55123e9
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffffabb8d988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffffabb8d988 pid: 1271 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 1271)
+spawned uWSGI worker 1 (pid: 1276, cores: 1)
+spawned uWSGI worker 2 (pid: 1277, cores: 1)
+Gracefully killing worker 2 (pid: 1277)...
+...gracefully killing workers...
+Gracefully killing worker 1 (pid: 1276)...
+worker 1 buried after 1 seconds
+worker 2 buried after 1 seconds
+binary reloading uWSGI...
+chdir() to /home/docbonanno
+closing all non-uwsgi socket fds > 2 (max_fd = 1048576)...
+found fd 3 mapped to socket 0 (0.0.0.0:3001)
+running /usr/local/bin/uwsgi
+[uWSGI] getting INI configuration from /etc/uwsgi/sites/docbonanno.ini
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 20:04:41 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 4f53c55123e9
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 inherited INET address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffffafbbd988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0xffffafbbd988 pid: 1271 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+gracefully (RE)spawned uWSGI master process (pid: 1271)
+spawned uWSGI worker 1 (pid: 2825, cores: 1)
+spawned uWSGI worker 2 (pid: 2826, cores: 1)
+[pid: 2825|app: 0|req: 1/1] 151.101.0.223 () {46 vars in 862 bytes} [Sun Mar 15 20:04:43 2026] GET /admin/ => generated 0 bytes in 13 msecs (HTTP/1.1 302) 10 headers in 372 bytes (1 switches on core 0)
+[pid: 2826|app: 0|req: 1/2] 151.101.0.223 () {46 vars in 899 bytes} [Sun Mar 15 20:04:43 2026] GET /admin/login/?next=/admin/ => generated 4173 bytes in 28 msecs (HTTP/1.1 200) 10 headers in 470 bytes (1 switches on core 0)
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 20:05:19 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 4f53c55123e9
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+probably another instance of uWSGI is running on the same address (0.0.0.0:3001).
+bind(): Address already in use [core/socket.c line 769]
+Sun Mar 15 20:05:40 2026 - uWSGI worker 1 error: the master disconnected from this worker. Shutting down the worker.
+Sun Mar 15 20:05:40 2026 - uWSGI worker 2 error: the master disconnected from this worker. Shutting down the worker.
+*** Starting uWSGI 2.0.31 (64bit) on [Sun Mar 15 20:05:59 2026] ***
+compiled with version: 14.2.0 on 12 March 2026 21:54:13
+os: Linux-6.12.72-linuxkit #1 SMP Wed Feb 25 13:21:17 UTC 2026
+nodename: 4f53c55123e9
+machine: aarch64
+clock source: unix
+detected number of CPU cores: 8
+current working directory: /home/docbonanno
+detected binary path: /usr/local/bin/uwsgi
+!!! no internal routing support, rebuild with pcre support !!!
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+chdir() to /home/docbonanno
+your memory page size is 4096 bytes
+ *** WARNING: you have enabled harakiri without post buffering. Slow upload could be rejected on post-unbuffered webservers *** 
+detected max file descriptor number: 1048576
+lock engine: pthread robust mutexes
+thunder lock: enabled
+uwsgi socket 0 bound to TCP address 0.0.0.0:3001 fd 3
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+Python version: 3.12.13 (main, Mar  3 2026, 20:25:07) [GCC 14.2.0]
+Python main interpreter initialized at 0xffff92aad988
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+python threads support enabled
+your server socket listen backlog is limited to 500 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 218760 bytes (213 KB) for 2 cores
+*** Operational MODE: preforking ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0xffff92aad988 pid: 4475 (default app)
+uWSGI running as root, you can use --uid/--gid/--chroot options
+*** WARNING: you are running uWSGI as root !!! (use the --uid flag) *** 
+spawned uWSGI master process (pid: 4475)
+spawned uWSGI worker 1 (pid: 4488, cores: 1)
+spawned uWSGI worker 2 (pid: 4489, cores: 1)
